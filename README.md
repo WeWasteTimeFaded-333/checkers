@@ -1,4 +1,5 @@
-![Uploading game.png…]()
+<img width="960" height="600" alt="game" src="https://github.com/user-attachments/assets/48ba80b7-a807-4e7f-a8df-7d29af7bd624" />
+
 
 
 🎮 ДВЕ НА КРАЙ — настольная игра в шашки
