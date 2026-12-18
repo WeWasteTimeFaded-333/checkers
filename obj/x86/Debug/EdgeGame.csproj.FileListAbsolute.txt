@@ -1,0 +1,8 @@
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\obj\x86\Debug\EdgeGame.csproj.AssemblyReference.cache
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\obj\x86\Debug\EdgeGame.MainForm.resources
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\obj\x86\Debug\EdgeGame.csproj.GenerateResource.cache
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\obj\x86\Debug\EdgeGame.csproj.CoreCompileInputs.cache
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\bin\Debug\EdgeGame.exe
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\bin\Debug\EdgeGame.pdb
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\obj\x86\Debug\EdgeGame.exe
+C:\Users\ascend\Desktop\Новая папка\EdgeGame_buttons_disabled\EdgeGame\obj\x86\Debug\EdgeGame.pdb
