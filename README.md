@@ -1,4 +1,5 @@
-<img width="960" height="600" alt="game" src="https://github.com/user-attachments/assets/48ba80b7-a807-4e7f-a8df-7d29af7bd624" />
+<img width="960" height="600" alt="startPanel" src="https://github.com/user-attachments/assets/5644b953-ba55-4191-bf17-1c9c55e8007d" />
+
 
 
 
