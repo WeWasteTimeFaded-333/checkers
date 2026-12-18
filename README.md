@@ -1,7 +1,5 @@
-<img width="960" height="600" alt="finish" src="https://github.com/user-attachments/assets/7b0a68c2-9deb-483d-9e29-07a78645499a" />
-<img width="960" height="600" alt="startPanel" src="https://github.com/user-attachments/assets/fc86333d-c970-46f4-8a16-61d74db65ff3" />
-<img width="960" height="600" alt="rules" src="https://github.com/user-attachments/assets/3b4c4c2d-4322-47ef-8cc3-9c49e39442e1" />
-<img width="960" height="600" alt="game" src="https://github.com/user-attachments/assets/d18bc549-9523-4d4c-b9d5-d3982576171e" />
+![Uploading game.png…]()
+
 
 🎮 ДВЕ НА КРАЙ — настольная игра в шашки
 «Две на край» — настольная игра для двух игроков, основанная на упрощённой версии шашек на квадратном игровом поле размером 6 × 6 клеток.
